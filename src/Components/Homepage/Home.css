@@ -1,0 +1,127 @@
+/* Home.css */
+
+.outer-wrapper {
+    padding: 10px;
+ 
+  }
+  
+  .pill-container {
+    position: relative;
+    width: 100%;
+    height:300px;
+    margin: 0 auto;
+    background-color: #ff7622; /* Coral Orange */
+    border-radius: 50px;
+    padding: 60px 40px;
+    color: white;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  }
+  .pizzaimg {
+    position: absolute;
+    z-index: 1;
+    height: 400px;
+    width: 600px;
+    left: 100px;
+    top: 60px;
+  }
+  .pill-menu {
+    
+    width: 60%;
+    height:140px;
+    margin: 0 auto;
+    background-color: #dddddd; /* Coral Orange */
+    border-radius: 50px;
+    padding:10px 40px;
+    color: #333333;
+    background-color: #ffffff;
+    box-shadow: 6px 6px 10px 0px rgba(0, 0, 0, 0.4);
+  }
+ 
+ .categories{
+    font-size: 50px;
+    margin-top: 80px;
+    text-align: center;
+  }
+  .catimg {
+    overflow: hidden;
+    height: 100px;
+    width: 100px;
+   
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 50px;
+    box-shadow: rgba(0, 0, 0, 0.2) 0px 20px 30px;
+  }
+  
+  .head1{
+    font-size: 90px;
+  }
+  .head2{
+    font-size: 30px;
+  }
+  @media (max-width: 576px) {
+    .pill-container {
+        width: 100%;
+        height:170px;
+        
+      }
+  
+    .pizzaimg {
+        position: absolute;
+        z-index: 1;
+        height: 200px;
+        width: 300px;
+        left: -40px;
+        top: 50px;
+      }
+      .head1{
+        margin-left: 170px;
+        font-size: 25px;
+      }
+      .head2{
+        margin-left: 170px;
+        font-size: 16px;
+      }
+     
+      .pill-menu {
+    
+        width: 100%;
+        height:85px;
+        margin: 0 auto;
+        background-color: #dddddd; /* Coral Orange */
+        border-radius: 50px;
+        color: #333333;
+        background-color: #ffffff;
+        box-shadow: 6px 6px 10px 0px rgba(0, 0, 0, 0.4);
+      }
+     
+     .categories{
+        font-size: 30px;
+        margin-top: 80px;
+        text-align: center;
+      }
+      .catimg {
+        overflow: hidden;
+        height: 50px;
+        width: 50px;
+        background-color: #dfbb9f; /* black background */
+        border-radius: 50%;
+        display: flex;
+        margin-left: 10px;
+        align-items: center;
+        justify-content: center;
+      
+        box-shadow: rgba(0, 0, 0, 0.2) 0px 20px 30px;
+      }
+      .menubtn{
+        margin-left: 170px;
+        height: 30px ;
+        width: 130px;
+        margin-top: -20px;
+        padding: 2px;
+      }
+      
+  }
+  

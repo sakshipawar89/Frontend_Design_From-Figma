@@ -1,0 +1,53 @@
+.fish-card {
+    width: 40rem;
+    border: none;
+    background-color: lightgrey;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    border-radius: 20px;
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .fish-card:hover {
+    transform: scale(1.01);
+  }
+  
+  .fish-img {
+    object-fit: cover;
+    height: 300px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+  }
+  
+  .inner-detail-card {
+    border-radius: 16px;
+    background-color: #f9fcff;
+  
+  }
+  .inner-descipt{
+
+font-size: 1.5rem;
+    color: #555;
+    
+  }
+  
+  .inner-description {
+  
+    color: #555;
+    justify-content: start;
+  }
+  
+  .add-btn {
+    width: 40px;
+    height: 40px;
+    line-height: 1;
+    padding: 0;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(255, 193, 7, 0.4);
+  }
+  
+  @media (max-width: 576px) {
+    .fish-card {
+      width: 100%;
+    }
+  }
+  

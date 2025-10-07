@@ -1,0 +1,42 @@
+/* Base styles - already defined */
+.cardimg {
+    height: 300px;
+    width: auto;
+    border-radius: 20px;
+    object-fit: cover;
+    padding: 10px;
+}
+
+.cardshadow {
+    box-shadow: rgba(67, 71, 85, 0.27) 0px 0px 0.25em,
+                rgba(90, 125, 188, 0.05) 0px 0.25em 1em;
+}
+
+.menutext {
+    font-size: 25px;
+}
+
+/* Media query for tablets and smaller devices */
+@media screen and (max-width: 768px) {
+    .cardimg {
+        height: 200px;
+        padding: 8px;
+    }
+
+    .menutext {
+        font-size: 20px;
+    }
+}
+
+/* Media query for mobile devices */
+@media screen and (max-width: 480px) {
+    .cardimg {
+        height: 150px;
+        padding: 5px;
+    }
+
+    .menutext {
+        font-size: 18px;
+        text-align: center;
+    }
+}
