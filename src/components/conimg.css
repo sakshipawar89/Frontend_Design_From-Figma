@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=DM+Serif+Text:ital@0;1&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playwrite+AU+SA:wght@100..400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Audiowide&family=DM+Serif+Text:ital@0;1&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playwrite+AU+SA:wght@100..400&display=swap');
+
+
+  button {
+   
+    transition: box-shadow 0.3s ease-in-out;
+    transition: box-shadow 0.3s ease-in-out;
+ 
+    
+  }
+
+  button:hover {
+    box-shadow: 0 0 20px rgba(0, 123, 255, 1), 0 0 30px rgba(0, 123, 255, 0.8);
+  }
+  .formtext 
+
+     {
+        border: 3px solid  #55e6a5 ; 
+        border-radius: 10px; 
+        padding: 20px; 
+        margin: 30px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+      }
+   
+  .maintext1{
+    font-family: "Anton", serif;
+    color: #55e6a5;
+    letter-spacing: 5px;
+    font-size: 3rem;
+  }
+  .text{
+    color:#55e6a5;
+  }
+  .maintext12{
+    font-family: "Anton", serif;
+    color: #55e6a5;
+    letter-spacing: 5px;
+    font-size: 3rem;
+  }
